@@ -1,11 +1,11 @@
 object FrmAgrCoord: TFrmAgrCoord
   Size.Width = 500.000000000000000000
-  Size.Height = 610.000000000000000000
+  Size.Height = 608.000000000000000000
   Size.PlatformDefault = False
   object Layout1: TLayout
     Align = Client
     Size.Width = 500.000000000000000000
-    Size.Height = 610.000000000000000000
+    Size.Height = 608.000000000000000000
     Size.PlatformDefault = False
     TabOrder = 0
     object Layout2: TLayout
@@ -146,6 +146,7 @@ object FrmAgrCoord: TFrmAgrCoord
             Size.PlatformDefault = False
             StyledSettings = [Family, Size]
             OnChange = EDescrChange
+            OnTyping = EDescrChange
           end
         end
       end
@@ -163,6 +164,7 @@ object FrmAgrCoord: TFrmAgrCoord
           Size.PlatformDefault = False
           TabOrder = 0
           Text = 'Guardar'
+          TextSettings.Trimming = None
           OnClick = BGuardarClick
         end
       end
@@ -170,14 +172,14 @@ object FrmAgrCoord: TFrmAgrCoord
     object Layout7: TLayout
       Align = Client
       Size.Width = 500.000000000000000000
-      Size.Height = 303.000000000000000000
+      Size.Height = 301.000000000000000000
       Size.PlatformDefault = False
       TabOrder = 3
       object Rectangle2: TRectangle
         Align = Client
         Fill.Color = claYellow
         Size.Width = 500.000000000000000000
-        Size.Height = 303.000000000000000000
+        Size.Height = 301.000000000000000000
         Size.PlatformDefault = False
         XRadius = 3.000000000000000000
         YRadius = 3.000000000000000000
@@ -190,34 +192,39 @@ object FrmAgrCoord: TFrmAgrCoord
           Margins.Right = 3.000000000000000000
           Margins.Bottom = 3.000000000000000000
           Size.Width = 494.000000000000000000
-          Size.Height = 297.000000000000000000
+          Size.Height = 295.000000000000000000
           Size.PlatformDefault = False
           StyledSettings = [Family, Style, FontColor]
           TabOrder = 0
           RowCount = 0
           Options = [AlternatingRowBackground, ColumnResize, ColumnMove, ColLines, RowLines, RowSelect, Tabs, Header, HeaderClick, AutoDisplacement]
           OnCellClick = SGridCellClick
-          Viewport.Width = 494.000000000000000000
-          Viewport.Height = 297.000000000000000000
+          Viewport.Width = 490.000000000000000000
+          Viewport.Height = 270.000000000000000000
           object ColDescr: TStringColumn
             Header = 'Descripci'#243'n'
+            HeaderSettings.TextSettings.WordWrap = False
             ReadOnly = True
             Size.Width = 291.000000000000000000
           end
           object ColID: TIntegerColumn
             Header = 'IDCoord'
+            HeaderSettings.TextSettings.WordWrap = False
             Visible = False
             Size.Width = 55.000000000000000000
           end
           object ColGeoSex: TStringColumn
+            HeaderSettings.TextSettings.WordWrap = False
             Visible = False
             Size.Width = 40.000000000000000000
           end
           object ColGeoDec: TStringColumn
+            HeaderSettings.TextSettings.WordWrap = False
             Visible = False
             Size.Width = 40.000000000000000000
           end
           object ColUTM: TStringColumn
+            HeaderSettings.TextSettings.WordWrap = False
             Visible = False
             Size.Width = 40.000000000000000000
           end
@@ -242,6 +249,7 @@ object FrmAgrCoord: TFrmAgrCoord
           Size.Height = 50.000000000000000000
           Size.PlatformDefault = False
           StyleLookup = 'arrowlefttoolbuttonbordered'
+          TextSettings.Trimming = None
           OnClick = SBVolverClick
         end
         object LTotPtos: TLabel
@@ -280,12 +288,12 @@ object FrmAgrCoord: TFrmAgrCoord
           object SBCompartir: TSpeedButton
             Action = ShowShareSheetAction1
             Align = Client
-            Enabled = True
             ImageIndex = -1
             Size.Width = 45.000000000000000000
             Size.Height = 45.000000000000000000
             Size.PlatformDefault = False
             StyleLookup = 'actiontoolbutton'
+            TextSettings.Trimming = None
           end
         end
       end

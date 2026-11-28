@@ -96,6 +96,7 @@ type
     procedure SBAgregarClick(Sender: TObject);
     procedure FrmAgrCoord1SBVolverClick(Sender: TObject);
     procedure FrmAgrCoord1BGuardarClick(Sender: TObject);
+    procedure FrmAgrCoordEDescrChange(Sender: TObject);
   private
     { Private declarations }
   public
@@ -139,6 +140,12 @@ begin
   FrmAgrCoord.SBVolverClick(Sender);
   FrmAgrCoord.Visible:=false;
   LayPrinc.Visible:=true;
+end;
+
+procedure TFPrinc.FrmAgrCoordEDescrChange(Sender: TObject);
+begin
+  FrmAgrCoord.EDescrChange(Sender);
+
 end;
 
 procedure TFPrinc.LctSensorHeadingChanged(Sender: TObject;

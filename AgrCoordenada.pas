@@ -114,7 +114,7 @@ end;
 
 procedure TFrmAgrCoord.EDescrChange(Sender: TObject);
 begin
-  BGuardar.Enabled:=EDescr.Text.Trim<>'';
+  BGuardar.Enabled:=EDescr.Text.Length>0;
 end;
 
 procedure TFrmAgrCoord.Eliminar(ID: integer);
