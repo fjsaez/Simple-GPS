@@ -128,6 +128,7 @@ begin
   FrmAgrCoord.ValInicio;
   FrmAgrCoord.Visible:=false;
   LayPrinc.Visible:=true;
+  SwitchGPSSwitch(Self);
 end;
 
 procedure TFPrinc.FrmAgrCoord1BGuardarClick(Sender: TObject);
