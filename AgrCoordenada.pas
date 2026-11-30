@@ -51,6 +51,7 @@ type
     procedure SGridCellClick(const Column: TColumn; const Row: Integer);
     procedure ShowShareSheetAction1BeforeExecute(Sender: TObject);
     procedure EDescrChange(Sender: TObject);
+    procedure EDescrChangeTracking(Sender: TObject);
   private
     { Private declarations }
   public
@@ -113,6 +114,11 @@ begin
 end;
 
 procedure TFrmAgrCoord.EDescrChange(Sender: TObject);
+begin
+  //BGuardar.Enabled:=EDescr.Text.Length>0;
+end;
+
+procedure TFrmAgrCoord.EDescrChangeTracking(Sender: TObject);
 begin
   BGuardar.Enabled:=EDescr.Text.Length>0;
 end;

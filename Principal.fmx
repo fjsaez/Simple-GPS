@@ -38705,7 +38705,6 @@ object FPrinc: TFPrinc
             inherited EDescr: TEdit
               Margins.Bottom = 3.000000000000000000
               Size.Height = 58.000000000000000000
-              OnChange = FrmAgrCoordEDescrChange
             end
           end
         end

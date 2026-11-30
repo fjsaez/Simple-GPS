@@ -145,8 +145,7 @@ end;
 
 procedure TFPrinc.FrmAgrCoordEDescrChange(Sender: TObject);
 begin
-  FrmAgrCoord.EDescrChange(Sender);
-
+  //FrmAgrCoord.EDescrChange(Sender);
 end;
 
 procedure TFPrinc.LctSensorHeadingChanged(Sender: TObject;

@@ -145,8 +145,7 @@ object FrmAgrCoord: TFrmAgrCoord
             Size.Height = 61.000000000000000000
             Size.PlatformDefault = False
             StyledSettings = [Family, Size]
-            OnChange = EDescrChange
-            OnTyping = EDescrChange
+            OnChangeTracking = EDescrChangeTracking
           end
         end
       end
